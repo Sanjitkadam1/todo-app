@@ -1,0 +1,103 @@
+{
+  "next_id": 8,
+  "tasks": [
+    {
+      "id": 1,
+      "name": "Test",
+      "description": "Test",
+      "approx_time": "50 Mins",
+      "soft_deadline": "2025-08-10T00:00:00",
+      "color": "#ff0000",
+      "task_type": "Work",
+      "tags": [],
+      "priority": "Urgent",
+      "completed": false,
+      "created_date": "2025-08-15T17:00:55.454071",
+      "modified_date": "2025-08-15T17:00:55.454073"
+    },
+    {
+      "id": 2,
+      "name": "TEst",
+      "description": "",
+      "approx_time": "",
+      "soft_deadline": null,
+      "color": "#ADD8E6",
+      "task_type": "General",
+      "tags": [],
+      "priority": "Medium",
+      "completed": false,
+      "created_date": "2025-08-15T17:03:26.532207",
+      "modified_date": "2025-08-15T17:03:26.532209"
+    },
+    {
+      "id": 3,
+      "name": "TEst!",
+      "description": "",
+      "approx_time": "10 Mins",
+      "soft_deadline": "2025-08-15T00:00:00",
+      "color": "#ADD8E6",
+      "task_type": "General",
+      "tags": [],
+      "priority": "Medium",
+      "completed": false,
+      "created_date": "2025-08-15T17:04:05.045598",
+      "modified_date": "2025-08-15T17:04:05.045599"
+    },
+    {
+      "id": 4,
+      "name": "test",
+      "description": "test",
+      "approx_time": "10",
+      "soft_deadline": "2025-08-15T00:00:00",
+      "color": "#ADD8E6",
+      "task_type": "General",
+      "tags": [],
+      "priority": "Medium",
+      "completed": false,
+      "created_date": "2025-08-15T17:05:22.278515",
+      "modified_date": "2025-08-15T17:05:22.278516"
+    },
+    {
+      "id": 5,
+      "name": "12121",
+      "description": "",
+      "approx_time": "",
+      "soft_deadline": null,
+      "color": "#ADD8E6",
+      "task_type": "General",
+      "tags": [],
+      "priority": "Medium",
+      "completed": false,
+      "created_date": "2025-08-15T17:05:48.134910",
+      "modified_date": "2025-08-15T17:05:48.134912"
+    },
+    {
+      "id": 6,
+      "name": "test",
+      "description": "",
+      "approx_time": "",
+      "soft_deadline": null,
+      "color": "#ADD8E6",
+      "task_type": "General",
+      "tags": [],
+      "priority": "Medium",
+      "completed": false,
+      "created_date": "2025-08-15T17:06:37.417857",
+      "modified_date": "2025-08-15T17:06:37.417859"
+    },
+    {
+      "id": 7,
+      "name": "test",
+      "description": "",
+      "approx_time": "",
+      "soft_deadline": null,
+      "color": "#ADD8E6",
+      "task_type": "General",
+      "tags": [],
+      "priority": "Medium",
+      "completed": false,
+      "created_date": "2025-08-15T17:10:36.697303",
+      "modified_date": "2025-08-15T17:10:36.697304"
+    }
+  ]
+}
